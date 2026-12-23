@@ -1,0 +1,30 @@
+# 自选股：报告中用 ⭐ 标注，盘前会单独拉价格和新闻
+watchlist:
+  - AAPL
+  - MSFT
+  - NVDA
+  - TSLA
+  - AMZN
+  - GOOGL
+  - META
+
+# 重点大盘股：这些公司的财报会出现在周报里（另外 watchlist 永远包含）
+major_tickers: [
+  AAPL, MSFT, NVDA, AMZN, GOOGL, META, TSLA, AVGO, BRK.B, LLY, JPM, V, MA, UNH, XOM,
+  WMT, COST, HD, PG, JNJ, ORCL, NFLX, CRM, AMD, ADBE, BAC, KO, PEP, CVX, MRK, ABBV,
+  TMO, CSCO, ACN, MCD, ABT, INTC, QCOM, TXN, IBM, INTU, AMAT, MU, LRCX, PLTR, NOW,
+  GS, MS, WFC, C, BLK, AXP, CAT, DE, BA, GE, HON, UPS, NKE, SBUX, DIS, CMCSA, T, VZ,
+  PFE, TGT, LOW, TJX, MDT, ISRG, PANW, SNOW, UBER, SHOP, ARM, TSM, ASML, BABA, PDD,
+  DELL, HPQ, MRVL, ADI, KLAC, SMCI, CRWD, ZS, WDAY, ADSK, LULU, FDX, GIS, ONON
+]
+
+timezone: America/New_York
+
+llm:
+  provider: openai        # openai | anthropic
+  openai_model: gpt-5.5
+  anthropic_model: claude-opus-5-5
+  effort: medium          # low | medium | high （两家都支持）
+  research_max_searches: 8
+
+reports_dir: reports
